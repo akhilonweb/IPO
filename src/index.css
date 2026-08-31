@@ -1,0 +1,100 @@
+:root {
+  --bg: #f0eee9;
+  --paper: #ffffff;
+  --ink: #1a1a1a;
+  --ink-soft: #333333;
+  --muted: #666666;
+  --muted-2: #777777;
+  --faint: #999999;
+  --line: rgba(0, 0, 0, 0.25);
+  --line-soft: rgba(0, 0, 0, 0.12);
+  --accent: #e8564f;
+  --accent-hover: #c33f39;
+  --accent-tint: #f7b6a3;
+  --serif: 'Source Serif 4', 'Times New Roman', Times, serif;
+
+  color-scheme: light;
+  font: 16px/1.5 var(--serif);
+  color: var(--ink-soft);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  color: var(--ink);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+button {
+  font-family: var(--serif);
+  cursor: pointer;
+}
+
+input {
+  font-family: var(--serif);
+}
+
+.pill-btn {
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  padding: 8px 20px;
+  font-size: 14px;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.pill-btn:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.pill-btn.solid {
+  background: var(--ink);
+  color: #fff;
+}
+
+.pill-btn.solid:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.pill-btn.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
